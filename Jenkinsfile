@@ -36,7 +36,7 @@ pipeline {
             steps {
                 sh '''
                 scp -i asiakey.pem index.html ubuntu@15.152.22.211:/home/ubuntu/
-                ssh -i asiakey.pem ubuntu@15.152.22.211
+                ssh -i /var/lib/jenkins/asiakey.pem  ubuntu@15.152.22.211
                 sudo cp /home/ubuntu/index.html /var/www/html/index.html
                 '''
             }
